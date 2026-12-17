@@ -1,4 +1,4 @@
-* {}
+
 
 body {
   height: 100%;
@@ -69,7 +69,7 @@ body {
   bottom: 0vh;
   padding: 10px;
   width: 70%;
-  transform: translate(-10px, 0);
+  transform: translate(-10px, -5vh);
 }
 
 .chatMessageInput input {

@@ -6,7 +6,16 @@ export default function Chat(props) {
 
     const [messageInput, setMessageInput] = useState("");
 
-    if (props.chatId === "0") return <></>
+
+    const emptyChat = <>
+        <div className="chat" >
+            <h3>Welcome</h3>
+            <h6>Please Pick a chat :{')'}</h6>
+        </div>
+
+    </>
+
+    if (props.chatId === "0") return emptyChat
     let chat
     try {
         //get the main chat by the chat ID you clicked
@@ -83,7 +92,7 @@ export default function Chat(props) {
         </div>
     } else {
         input = <div id="chatMessageInput" className="chatMessageInput">
-            <input disabled={true} onClick={()=>{props.setShowPopup(true)}} value={'Please enter a name first'} type="text" />
+            <input disabled={true} onClick={() => { props.setShowPopup(true) }} value={'Please enter a name first'} type="text" />
             <button onClick={async () => { props.setShowPopup(true) }}>Insert Name</button>
 
         </div>
@@ -111,11 +120,11 @@ export default function Chat(props) {
                         })
                     }
 
-                <br></br><br></br><br></br><br></br><br></br><br></br><br></br>
+                    <br></br><br></br><br></br><br></br><br></br><br></br><br></br>
                 </div>
 
                 {input}
-                
+
             </div>
 
         </>
